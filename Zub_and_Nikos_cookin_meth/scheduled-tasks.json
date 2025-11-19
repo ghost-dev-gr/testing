@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Saving Game",
+    "commands": "/save-all",
+    "time": "17:45:00",
+    "repeatType": "interval",
+    "enabled": true,
+    "intervalValue": 15,
+    "intervalUnit": "minutes",
+    "id": "task-1756568683928-z5v09l0wg",
+    "nextRun": "2025-09-03T18:30:00.000Z",
+    "lastRun": "2025-09-03T18:30:00.002Z"
+  }
+]
